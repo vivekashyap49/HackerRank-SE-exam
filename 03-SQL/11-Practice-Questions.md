@@ -44,7 +44,7 @@ Run the sample schema from 02-Sample-Database.sql first. Use MySQL 8 syntax unle
 
 ## Expected checks
 - Q7 returns 10.
-- Q8 returns 69000.
+- Q8 returns 68000.
 - Q14 includes Legal with employee_count 0.
 - Q16 returns Legal.
 - Q21 returns 80000.
