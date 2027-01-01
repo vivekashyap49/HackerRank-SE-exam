@@ -31,7 +31,7 @@ static (int Count, double Average) AnalyzeReviews(
     Func<int, string> fetchPage)
 {
     int count = 0;
-    long totalScore = 0;
+    double totalScore = 0;
     int totalPages = 1;
 
     for (int page = 1; page <= totalPages; page++)
@@ -49,7 +49,7 @@ static (int Count, double Average) AnalyzeReviews(
                 if (active && score >= 70)
                 {
                     count++;
-                    totalScore += (long)score;
+                    totalScore += score;
                 }
             }
         }
