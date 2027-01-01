@@ -15,7 +15,7 @@ static char? FirstUnique(string text)
 **Examples**
 - Input: `swiss` → Output: `w`
 - Input: `aabbcc` → Output: `null`
-- Input: `aAbA` → Output: `b`
+- Input: `aAbA` → Output: `a`
 
 Aim for O(n) time.
 

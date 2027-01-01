@@ -50,7 +50,7 @@ Page 2:
 ]}
 ```
 
-Expected: Count = 3; TotalPoints = 16.
+Expected: Count = 3; TotalPoints = 18.
 
 Use `System.Text.Json` and process every page.
 
