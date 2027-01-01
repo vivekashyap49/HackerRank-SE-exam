@@ -8,8 +8,8 @@ The public HackerRank Software Engineer certification covers Problem Solving, SQ
 - [x] [01 REST API](01-REST-API/README.md): HTTP, JSON, parsing, deserialization, pagination and practice.
 - [x] [02 C# Problem Solving](02-CSharp-Problem-Solving/README.md): input, arrays, strings, collections, sorting, searching, stack, queue, LINQ and practice.
 - [x] [03 SQL](03-SQL/README.md): SELECT, filtering, aggregates, joins, subqueries, window functions, 30 practice questions and solutions.
-- [ ] 04 Mock Tests: original timed practice sets with separate solutions.
-- [ ] 05 Revision: templates, edge cases and exam checklist.
+- [ ] [04 Mock Tests](04-Mock-Tests/README.md): original timed simulations; first five of ten uploaded.
+- [ ] 05 Final Revision: templates, edge cases and exam checklist.
 
 ## Public references
 - [HackerRank Software Engineer certification](https://www.hackerrank.com/skills-verification/software_engineer)
