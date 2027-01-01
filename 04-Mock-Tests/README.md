@@ -19,6 +19,11 @@ Use the SQL sample schema from [03-SQL/02-Sample-Database.sql](../03-SQL/02-Samp
 | [03](Mock-03.md) | Array rotation | Filter and sort paginated users | Correlated subquery, LEFT JOIN, duplicates |
 | [04](Mock-04.md) | Balanced brackets | Filter paginated support tickets | SELF JOIN, date filter, aggregates |
 | [05](Mock-05.md) | Sliding window | Aggregate paginated sales | Nth salary, DENSE_RANK, latest order |
+| [06](Mock-06.md) | Move zeroes | Inventory filtering and sum | MAX, CASE, HAVING |
+| [07](Mock-07.md) | Longest unique substring | Ticket filtering and sum | Duplicate values, averages, HAVING |
+| [08](Mock-08.md) | First occurrence binary search | Eligible users and sorting | Top-N per group, average, counts |
+| [09](Mock-09.md) | Two Sum | Delivery filtering and sum | Department/company averages, ROW_NUMBER |
+| [10](Mock-10.md) | Matrix diagonal difference | Active review score average | DENSE_RANK, conditional aggregation, city sales |
 
 ## Solutions
 Solutions are deliberately separate:
@@ -27,6 +32,11 @@ Solutions are deliberately separate:
 - [Mock 03 solutions](Solutions/Mock-03-Solutions.md)
 - [Mock 04 solutions](Solutions/Mock-04-Solutions.md)
 - [Mock 05 solutions](Solutions/Mock-05-Solutions.md)
+- [Mock 06 solutions](Solutions/Mock-06-Solutions.md)
+- [Mock 07 solutions](Solutions/Mock-07-Solutions.md)
+- [Mock 08 solutions](Solutions/Mock-08-Solutions.md)
+- [Mock 09 solutions](Solutions/Mock-09-Solutions.md)
+- [Mock 10 solutions](Solutions/Mock-10-Solutions.md)
 
 ## Rules
 1. Start a timer before opening a mock.
@@ -40,4 +50,4 @@ Solutions are deliberately separate:
 ## Self-scoring
 Each section is worth 10 marks. Award marks for correct logic, complete edge-case handling and correct output. A solution that only matches the sample input is not full credit. These marks are a self-study rubric, not an official TCS pass mark.
 
-First batch: mocks 01–05 of 10. More mocks will be added in the next batch.
+All ten original practice mocks are now available. Next: complete the final revision module.
